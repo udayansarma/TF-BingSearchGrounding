@@ -1,0 +1,35 @@
+# Example terraform.tfvars file
+# Copy this file to terraform.tfvars and customize the values
+
+# Resource Group Configuration
+resource_group_name = "rg-bing-custom-search-demo"
+location            = "eastus"
+
+# Bing Custom Search Configuration
+bing_custom_search_name = "my-bing-search"
+bing_sku_name           = "S1"
+
+# Custom Search Configuration Instance
+configuration_name = "microsoft-docs-search"
+
+# Allowed domains to search (add your domains here)
+allowed_domains = [
+  "https://learn.microsoft.com",
+  "https://docs.microsoft.com",
+  "https://azure.microsoft.com"
+]
+
+# Blocked domains to exclude from search (optional)
+blocked_domains = []
+
+# Include subpages in search results
+include_subpages = true
+
+# Resource tags
+tags = {
+  Environment = "Development"
+  Project     = "AI-Agents"
+  ManagedBy   = "Terraform"
+  Owner       = "YourName"
+  CostCenter  = "Engineering"
+}

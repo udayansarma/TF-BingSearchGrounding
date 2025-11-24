@@ -1,0 +1,44 @@
+# Terraform State Files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variable files that may contain sensitive data
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Terraform directory
+.terraform/
+.terraform.lock.hcl
+
+# Plan files
+*.tfplan
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Azure files
+.azure/
+
+# Backend configuration (contains sensitive storage account info)
+backend-config.tfvars
+
+# PowerShell logs
+*.ps1.log

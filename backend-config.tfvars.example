@@ -1,0 +1,8 @@
+# Backend Configuration (Keep out of version control)
+# Copy this file to backend-config.tfvars and update with your values
+# Add backend-config.tfvars to .gitignore
+
+storage_account_name = "sttfstateyourorg001"  # Replace with your storage account name
+container_name       = "tfstate"
+key                  = "bing-custom-search/terraform.tfstate"
+resource_group_name  = "rg-terraform-state"
