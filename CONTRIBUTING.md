@@ -2,6 +2,10 @@
 
 Thank you for your interest in this project!
 
+## Sample Code Notice
+
+This is a **sample template** provided by Microsoft for demonstration and educational purposes. See the [LICENSE](LICENSE) file for complete terms.
+
 ## Read-Only Repository
 
 This repository is currently **read-only** for external contributors. While we appreciate your interest, we are not accepting pull requests or external contributions at this time.

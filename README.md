@@ -1,5 +1,7 @@
 # Grounding with Bing Custom Search for Azure AI Foundry - Terraform Template
 
+> **SAMPLE CODE NOTICE**: This is a sample template provided by Microsoft for demonstration and educational purposes. Use at your own discretion. See [LICENSE](LICENSE) for terms.
+
 ✅ **Fully automated deployment** with configuration included!
 
 This Terraform template deploys **Grounding with Bing Custom Search** with automated configuration - ready to use immediately with Azure AI Foundry agents. No manual portal configuration needed.
